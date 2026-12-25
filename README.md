@@ -2,11 +2,13 @@
 
 A free, open source arcade game that runs in your browser. Your ship is fixed in the center. Aim, fire, and clear the asteroid waves before they reach you.
 
+**[Play it now](https://center-defense.netlify.app)** on a computer, phone or tablet.
+
 It began as a remake of the first game I coded in 10th grade.
 
 ## Play
 
-Open `index.html` in a web browser. There is nothing to install, and it works offline.
+Use the link above, or download `index.html` and open it in a web browser. There is nothing to install, and the downloaded file works offline.
 
 - **Computer:** aim with the mouse and click to fire.
 - **Phone or tablet:** aim with the left stick and press **FIRE** on the right.
